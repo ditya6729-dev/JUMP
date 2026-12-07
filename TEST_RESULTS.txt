@@ -1,0 +1,11 @@
+test_constraints (test_jump.TestRank.test_constraints) ... ok
+test_cost (test_jump.TestRank.test_cost) ... ok
+test_empty (test_jump.TestRank.test_empty) ... ok
+test_fit (test_jump.TestRank.test_fit) ... ok
+test_invalid (test_jump.TestRank.test_invalid) ... ok
+test_tie (test_jump.TestRank.test_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
